@@ -17,7 +17,7 @@ export default function Experience() {
       ]
     },
     {
-      role: "Content Writer",
+      role: "Associate News Writer",
       company: "Mandaue City Local Government Unit",
       period: "2023 – 2025",
       bullets: [
